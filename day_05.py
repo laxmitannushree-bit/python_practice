@@ -34,7 +34,5 @@ print(~x)
 print(x>>2)
 print(y<<3)
 
-#Membership 
-x = Delhi
-print("D" not in x)
+
 
