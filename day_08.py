@@ -1,6 +1,7 @@
 import random
 
 jackpot = random.randint(1,100)
+print(jackpot)
 guess = int(input("chal  guess kar"))
 
 counter = 1
